@@ -1,0 +1,236 @@
+{
+  "heading": "G8_Comparing Sums And Differences Of Integers, Number Sentences",
+  "topics": [
+    {
+      "heading": "Comparing Sums And Differences Of Integers, Number Sentences",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "Compare the sum and the difference of –10 and –2. Which is greater?<br>(–10) + (–2) and (–10) – (–2)"
+    ],
+    "options": [
+      { "text": "Sum" },
+      { "text": "Difference" },
+      { "text": "Both are equal" },
+      { "text": "Cannot be determined" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "Compare the sum and the difference of 7 and –5. Which is greater?<br>7 + (–5) and 7 – (–5)"
+    ],
+    "options": [
+      { "text": "Sum" },
+      { "text": "Difference" },
+      { "text": "Both are equal" },
+      { "text": "Cannot be determined" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Compare the sum and the difference of –9 and 4. Which is greater?<br>(–9) + 4 and (–9) – 4"
+    ],
+    "options": [
+      { "text": "Sum" },
+      { "text": "Difference" },
+      { "text": "Both are equal" },
+      { "text": "Cannot be determined" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "Meera added a negative number whose absolute value is greater than 60 to −20. <br>Dev subtracted the same negative number from −20.<br> Who will get the larger answer?"
+    ],
+    "options": [
+      { "text": "Meera" },
+      { "text": "Dev" },
+      { "text": "Both get the same" },
+      { "text": "Cannot be compared" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Anaya added a negative number whose absolute value is greater than 15 to −8. <br>Vikram subtracted the same negative number from −8.<br> Who will end up with the smaller result?"
+    ],
+    "options": [
+      { "text": "Anaya" },
+      { "text": "Vikram" },
+      { "text": "Both get the same" },
+      { "text": "Cannot be compared" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Which sign should be placed in the blank to make the following statement true?<br>−460 + 150 + 40  ______ −500 + 200 + 50"
+    ],
+    "options": [
+      { "text": ">" },
+      { "text": "<" },
+      { "text": "=" },
+      { "text": "None of these" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Which sign should be placed in the blank to make the following statement true?<br>−275 + 95 + 60 ______ −420 + 210 + 45"
+    ],
+    "options": [
+      { "text": ">" },
+      { "text": "<" },
+      { "text": "=" },
+      { "text": "None of these" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "Riya added –18 to a number that is already negative.<br> Kabir subtracted –18 from the same number.<br> Who gets the greater result?"
+    ],
+    "options": [
+      { "text": "Riya" },
+      { "text": "Kabir" },
+      { "text": "Both equal" },
+      { "text": "Cannot say" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "Leo adds a negative number to –10.<br> Meera subtracts that same negative number from –10.<br> Whose final answer will be greater?"
+    ],
+    "options": [
+      { "text": "Leo" },
+      { "text": "Meera" },
+      { "text": "Both same" },
+      { "text": "Cannot be determined" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "Which sign should be used >, < or = in the place of ______ to make the following statement true?<br>-312 + 120 + 72 ________ -425 + 175 + 90"
+    ],
+    "options": [
+      { "text": ">" },
+      { "text": "<" },
+      { "text": "=" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "Which of the following shows the minimum rise in water level of a river?"
+    ],
+    "options": [
+      { "text": "–5 m to 3 m" },
+      { "text": "2 m to 9 m" },
+      { "text": "–12 m to –4 m" },
+      { "text": "–3 m to 1 m" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "Which of the following shows the greatest gain in elevation during a hike?"
+    ],
+    "options": [
+      { "text": "–200 m to –50 m" },
+      { "text": "100 m to 250 m" },
+      { "text": "–150 m to 100 m" },
+      { "text": "0 m to 120 m" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "Which of the following shows the maximum rise in temperature?"
+    ],
+    "options": [
+      { "text": "-5°C to 5°C" },
+      { "text": "-10°C to 12°C" },
+      { "text": "-20°C to -5°C" },
+      { "text": "-8°C to 4°C" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "Which number makes the statement true?<br>−9 + ______ = −2"
+    ],
+    "input": [""],
+    "answer": ["7"]
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "Which number makes the statement true?<br>______ − (−7) = 12"
+    ],
+    "input": [""],
+    "answer": ["5"]
+  },
+  {
+    "questionNo": 16,
+    "question": [
+      "Which number makes the statement true?<br>______ − (−4) = −6"
+    ],
+    "input": [""],
+    "answer": ["-10"]
+  },
+  {
+    "questionNo": 17,
+    "question": [
+      "Which number makes the statement true?<br>______ + 6 = −4"
+    ],
+    "input": [""],
+    "answer": ["-10"]
+  },
+  {
+    "questionNo": 18,
+    "question": [
+      "Which number makes the statement true?<br>______ − (−3) = 8"
+    ],
+    "input": [""],
+    "answer": ["5"]
+  },
+  {
+    "questionNo": 19,
+    "question": [
+      "Which number makes the statement true?<br>−4 × ______ = −28"
+    ],
+    "input": [""],
+    "answer": ["7"]
+  },
+  {
+    "questionNo": 20,
+    "question": [
+      "Which number makes the statement true?<br>______ ÷ 9 = −6"
+    ],
+    "input": [""],
+    "answer": ["-54"]
+  }
+]
+
+
+    }
+  ]
+}
